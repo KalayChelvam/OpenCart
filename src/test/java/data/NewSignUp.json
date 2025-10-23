@@ -1,0 +1,28 @@
+{
+"newRegistration": [
+{
+"name"	:	"testing",
+"email"	:	"qiuytr@gmail.com",
+"password"	:	"password",
+"firstName"	:	"Firsttest",
+"lastName"	:	"Lasttest",
+"address"	:	"Testing Address",
+"state"		:	"TN",
+"city"		:	"CN",
+"zipCode"	:	"123456",
+"phoneNumber"	:	"2222222222"
+},
+{
+"name"	:	"testing1",
+"email"	:	"vderuyn@gmail.com",
+"password"	:	"password",
+"firstName"	:	"Firsttest",
+"lastName"	:	"Lasttest",
+"address"	:	"Testing Address",
+"state"		:	"TN",
+"city"		:	"CN",
+"zipCode"	:	"123456",
+"phoneNumber"	:	"2222222222"
+}
+]
+}
